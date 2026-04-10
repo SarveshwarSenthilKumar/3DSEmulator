@@ -1,0 +1,3 @@
+C:/Users/sarve/Documents/Desktop Contents/GitHub Repositories/3DSEmulator/build/CMakeFiles/3ds_emulator_gui.dir
+C:/Users/sarve/Documents/Desktop Contents/GitHub Repositories/3DSEmulator/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/sarve/Documents/Desktop Contents/GitHub Repositories/3DSEmulator/build/CMakeFiles/ZERO_CHECK.dir

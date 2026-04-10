@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\sarve\Documents\Desktop Contents\GitHub Repositories\3DSEmulator\src\main_console.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\sarve\Documents\Desktop Contents\GitHub Repositories\3DSEmulator\src\emulator_console.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\sarve\Documents\Desktop Contents\GitHub Repositories\3DSEmulator\src\cpu\arm11.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\sarve\Documents\Desktop Contents\GitHub Repositories\3DSEmulator\src\memory\memory.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\sarve\Documents\Desktop Contents\GitHub Repositories\3DSEmulator\src\loader\rom_loader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\sarve\Documents\Desktop Contents\GitHub Repositories\3DSEmulator\src\system\system.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\sarve\Documents\Desktop Contents\GitHub Repositories\3DSEmulator\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{B90C17BC-929B-31C4-B463-EA2A21269F15}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

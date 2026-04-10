@@ -1,0 +1,10 @@
+^C:\USERS\SARVE\DOCUMENTS\DESKTOP CONTENTS\GITHUB REPOSITORIES\3DSEMULATOR\BUILD\CMAKEFILES\AFFF9683ED08C0B92EC9E36FC5AAE06F\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/sarve/Documents/Desktop Contents/GitHub Repositories/3DSEmulator" "-BC:/Users/sarve/Documents/Desktop Contents/GitHub Repositories/3DSEmulator/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/sarve/Documents/Desktop Contents/GitHub Repositories/3DSEmulator/build/3DSEmulator.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,7 @@
+C:\Users\sarve\Documents\Desktop Contents\GitHub Repositories\3DSEmulator\src\main_gui.cpp;C:\Users\sarve\Documents\Desktop Contents\GitHub Repositories\3DSEmulator\build\3ds_emulator_gui.dir\Debug\main_gui.obj
+C:\Users\sarve\Documents\Desktop Contents\GitHub Repositories\3DSEmulator\src\emulator_gui.cpp;C:\Users\sarve\Documents\Desktop Contents\GitHub Repositories\3DSEmulator\build\3ds_emulator_gui.dir\Debug\emulator_gui.obj
+C:\Users\sarve\Documents\Desktop Contents\GitHub Repositories\3DSEmulator\src\cpu\arm11.cpp;C:\Users\sarve\Documents\Desktop Contents\GitHub Repositories\3DSEmulator\build\3ds_emulator_gui.dir\Debug\arm11.obj
+C:\Users\sarve\Documents\Desktop Contents\GitHub Repositories\3DSEmulator\src\memory\memory.cpp;C:\Users\sarve\Documents\Desktop Contents\GitHub Repositories\3DSEmulator\build\3ds_emulator_gui.dir\Debug\memory.obj
+C:\Users\sarve\Documents\Desktop Contents\GitHub Repositories\3DSEmulator\src\loader\rom_loader.cpp;C:\Users\sarve\Documents\Desktop Contents\GitHub Repositories\3DSEmulator\build\3ds_emulator_gui.dir\Debug\rom_loader.obj
+C:\Users\sarve\Documents\Desktop Contents\GitHub Repositories\3DSEmulator\src\system\system.cpp;C:\Users\sarve\Documents\Desktop Contents\GitHub Repositories\3DSEmulator\build\3ds_emulator_gui.dir\Debug\system.obj
+C:\Users\sarve\Documents\Desktop Contents\GitHub Repositories\3DSEmulator\src\ui\simple_window.cpp;C:\Users\sarve\Documents\Desktop Contents\GitHub Repositories\3DSEmulator\build\3ds_emulator_gui.dir\Debug\simple_window.obj
